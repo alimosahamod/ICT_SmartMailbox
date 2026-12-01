@@ -14,16 +14,6 @@ Open the published version here:
 
 ---
 
-## Week 10 documents (Participant Brief & Researcher Guide)
-
-The requested documents are in the [`docs/week10`](docs/week10) folder:
-
-- [Participant Brief – Resident](docs/week10/01_Participant_Brief_Resident.docx)
-- [Participant Brief – Caretaker](docs/week10/01_Participant_Brief_Caretaker.docx)
-- [Researcher Guide](docs/week10/02_Researcher_Guide.docx)
-
----
-
 ## About the project
 
 Smart Mailbox is a weatherproof sensor with a connected app. It sends notifications when letters or packages arrive, gives neighbors time-limited access to the mailbox, and helps building managers record large packages in secure storage rooms.
@@ -46,7 +36,6 @@ landingpageV2/
 ├── js/              # JavaScript files (landing.js, demo.js)
 ├── assets/          # Images, graphics, and icons
 ├── docs/            # Project documents
-│   └── week10/      # Participant Briefs and Researcher Guide
 └── README.md        # Project documentation
 ```
 
